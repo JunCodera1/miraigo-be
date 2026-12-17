@@ -1,0 +1,774 @@
+[
+ {
+  "key": "n5-chao-hoi",
+  "existingLessonId": 1,
+  "kind": "vocab",
+  "level": "N5",
+  "title": "Basic greetings",
+  "items": [
+   {
+    "term": "おはようございます",
+    "reading": "おはようございます",
+    "meaning": "Chào buổi sáng",
+    "example": "おはようございます、先生。",
+    "exampleVi": "Chào buổi sáng, thầy ạ.",
+    "note": ""
+   },
+   {
+    "term": "こんにちは",
+    "reading": "こんにちは",
+    "meaning": "Xin chào (ban ngày)",
+    "example": "こんにちは、お元気ですか。",
+    "exampleVi": "Xin chào, bạn khỏe không?",
+    "note": ""
+   },
+   {
+    "term": "こんばんは",
+    "reading": "こんばんは",
+    "meaning": "Chào buổi tối",
+    "example": "こんばんは、今日は寒いですね。",
+    "exampleVi": "Chào buổi tối, hôm nay lạnh nhỉ.",
+    "note": ""
+   },
+   {
+    "term": "さようなら",
+    "reading": "さようなら",
+    "meaning": "Tạm biệt",
+    "example": "さようなら、また明日。",
+    "exampleVi": "Tạm biệt, hẹn mai gặp lại.",
+    "note": ""
+   },
+   {
+    "term": "ありがとうございます",
+    "reading": "ありがとうございます",
+    "meaning": "Cảm ơn (lịch sự)",
+    "example": "手伝ってくれてありがとうございます。",
+    "exampleVi": "Cảm ơn bạn đã giúp tôi.",
+    "note": ""
+   },
+   {
+    "term": "すみません",
+    "reading": "すみません",
+    "meaning": "Xin lỗi; xin phép",
+    "example": "すみません、駅はどこですか。",
+    "exampleVi": "Xin lỗi, nhà ga ở đâu ạ?",
+    "note": ""
+   },
+   {
+    "term": "おやすみなさい",
+    "reading": "おやすみなさい",
+    "meaning": "Chúc ngủ ngon",
+    "example": "おやすみなさい、また明日。",
+    "exampleVi": "Chúc ngủ ngon, hẹn mai gặp.",
+    "note": ""
+   },
+   {
+    "term": "いただきます",
+    "reading": "いただきます",
+    "meaning": "Xin mời (nói trước khi ăn)",
+    "example": "みんなでいただきますと言います。",
+    "exampleVi": "Mọi người cùng nói \"itadakimasu\".",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "key": "n5-gioi-thieu",
+  "existingLessonId": 2,
+  "kind": "vocab",
+  "level": "N5",
+  "title": "Self introduction words",
+  "items": [
+   {
+    "term": "私",
+    "reading": "わたし",
+    "meaning": "tôi",
+    "example": "私はベトナム人です。",
+    "exampleVi": "Tôi là người Việt Nam.",
+    "note": ""
+   },
+   {
+    "term": "学生",
+    "reading": "がくせい",
+    "meaning": "học sinh, sinh viên",
+    "example": "兄は学生です。",
+    "exampleVi": "Anh trai tôi là sinh viên.",
+    "note": ""
+   },
+   {
+    "term": "先生",
+    "reading": "せんせい",
+    "meaning": "giáo viên",
+    "example": "田中さんは先生です。",
+    "exampleVi": "Anh Tanaka là giáo viên.",
+    "note": "Không dùng 先生 để tự gọi mình."
+   },
+   {
+    "term": "会社員",
+    "reading": "かいしゃいん",
+    "meaning": "nhân viên công ty",
+    "example": "父は会社員です。",
+    "exampleVi": "Bố tôi là nhân viên công ty.",
+    "note": ""
+   },
+   {
+    "term": "名前",
+    "reading": "なまえ",
+    "meaning": "tên",
+    "example": "お名前は何ですか。",
+    "exampleVi": "Bạn tên là gì?",
+    "note": ""
+   },
+   {
+    "term": "友達",
+    "reading": "ともだち",
+    "meaning": "bạn bè",
+    "example": "リンさんは私の友達です。",
+    "exampleVi": "Linh là bạn của tôi.",
+    "note": ""
+   },
+   {
+    "term": "日本人",
+    "reading": "にほんじん",
+    "meaning": "người Nhật",
+    "example": "マリアさんは日本人ではありません。",
+    "exampleVi": "Maria không phải người Nhật.",
+    "note": ""
+   },
+   {
+    "term": "初めまして",
+    "reading": "はじめまして",
+    "meaning": "rất hân hạnh được gặp",
+    "example": "初めまして、ランです。",
+    "exampleVi": "Rất hân hạnh, tôi là Lan.",
+    "note": "Chỉ nói ở lần gặp đầu tiên."
+   }
+  ]
+ },
+ {
+  "key": "n5-ngu-phap-wa-desu",
+  "existingLessonId": 3,
+  "kind": "grammar",
+  "level": "N5",
+  "title": "X wa Y desu",
+  "items": [
+   {
+    "term": "AはBです",
+    "reading": "",
+    "meaning": "A là B",
+    "example": "私は学生です。",
+    "exampleVi": "Tôi là sinh viên.",
+    "note": "Trợ từ は đọc là \"wa\"."
+   },
+   {
+    "term": "AはBではありません",
+    "reading": "",
+    "meaning": "A không phải là B",
+    "example": "これは辞書ではありません。",
+    "exampleVi": "Đây không phải là từ điển.",
+    "note": "Khi nói chuyện thân hơn: じゃありません."
+   },
+   {
+    "term": "〜ですか",
+    "reading": "",
+    "meaning": "Câu hỏi có hay không",
+    "example": "あなたは先生ですか。",
+    "exampleVi": "Bạn có phải là giáo viên không?",
+    "note": "Thêm か vào cuối câu, thường không cần dấu hỏi."
+   },
+   {
+    "term": "AのB",
+    "reading": "",
+    "meaning": "B của A",
+    "example": "これは私の本です。",
+    "exampleVi": "Đây là sách của tôi.",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "key": "n5-so-dem",
+  "existingLessonId": 4,
+  "kind": "vocab",
+  "level": "N5",
+  "title": "Numbers 1-10",
+  "items": [
+   {
+    "term": "一",
+    "reading": "いち",
+    "meaning": "1",
+    "example": "今、一時です。",
+    "exampleVi": "Bây giờ là 1 giờ.",
+    "note": ""
+   },
+   {
+    "term": "二",
+    "reading": "に",
+    "meaning": "2",
+    "example": "今、二時です。",
+    "exampleVi": "Bây giờ là 2 giờ.",
+    "note": ""
+   },
+   {
+    "term": "三",
+    "reading": "さん",
+    "meaning": "3",
+    "example": "今、三時です。",
+    "exampleVi": "Bây giờ là 3 giờ.",
+    "note": ""
+   },
+   {
+    "term": "四",
+    "reading": "よん・し",
+    "meaning": "4",
+    "example": "今、四時です。",
+    "exampleVi": "Bây giờ là 4 giờ.",
+    "note": "4 giờ đọc よじ."
+   },
+   {
+    "term": "五",
+    "reading": "ご",
+    "meaning": "5",
+    "example": "今、五時です。",
+    "exampleVi": "Bây giờ là 5 giờ.",
+    "note": ""
+   },
+   {
+    "term": "六",
+    "reading": "ろく",
+    "meaning": "6",
+    "example": "今、六時です。",
+    "exampleVi": "Bây giờ là 6 giờ.",
+    "note": ""
+   },
+   {
+    "term": "七",
+    "reading": "なな・しち",
+    "meaning": "7",
+    "example": "今、七時です。",
+    "exampleVi": "Bây giờ là 7 giờ.",
+    "note": "7 giờ đọc しちじ."
+   },
+   {
+    "term": "八",
+    "reading": "はち",
+    "meaning": "8",
+    "example": "今、八時です。",
+    "exampleVi": "Bây giờ là 8 giờ.",
+    "note": ""
+   },
+   {
+    "term": "九",
+    "reading": "きゅう・く",
+    "meaning": "9",
+    "example": "今、九時です。",
+    "exampleVi": "Bây giờ là 9 giờ.",
+    "note": "9 giờ đọc くじ."
+   },
+   {
+    "term": "十",
+    "reading": "じゅう",
+    "meaning": "10",
+    "example": "今、十時です。",
+    "exampleVi": "Bây giờ là 10 giờ.",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "key": "n4-bai1-tu-vung",
+  "level": "N4",
+  "kind": "vocab",
+  "course": "JLPT N4 Foundations",
+  "chapter": "Chương 1: Kế hoạch và ý định",
+  "chapterOrder": 1,
+  "section": "Từ vựng",
+  "sectionType": "VOCABULARY",
+  "sectionOrder": 1,
+  "title": "Từ vựng – Kế hoạch và ý định",
+  "items": [
+   {
+    "term": "予定",
+    "reading": "よてい",
+    "meaning": "dự định, lịch trình",
+    "example": "明日の予定を教えてください。",
+    "exampleVi": "Hãy cho tôi biết lịch trình ngày mai.",
+    "note": ""
+   },
+   {
+    "term": "旅行",
+    "reading": "りょこう",
+    "meaning": "du lịch",
+    "example": "夏休みに旅行します。",
+    "exampleVi": "Kỳ nghỉ hè tôi đi du lịch.",
+    "note": ""
+   },
+   {
+    "term": "準備",
+    "reading": "じゅんび",
+    "meaning": "chuẩn bị",
+    "example": "出かける準備をします。",
+    "exampleVi": "Tôi chuẩn bị để đi ra ngoài.",
+    "note": ""
+   },
+   {
+    "term": "計画",
+    "reading": "けいかく",
+    "meaning": "kế hoạch",
+    "example": "旅行の計画を立てます。",
+    "exampleVi": "Tôi lập kế hoạch cho chuyến đi.",
+    "note": ""
+   },
+   {
+    "term": "引っ越す",
+    "reading": "ひっこす",
+    "meaning": "chuyển nhà",
+    "example": "来月、新しい家に引っ越します。",
+    "exampleVi": "Tháng sau tôi chuyển sang nhà mới.",
+    "note": ""
+   },
+   {
+    "term": "留学",
+    "reading": "りゅうがく",
+    "meaning": "du học",
+    "example": "来年、日本へ留学するつもりです。",
+    "exampleVi": "Sang năm tôi dự định sang Nhật du học.",
+    "note": ""
+   },
+   {
+    "term": "試合",
+    "reading": "しあい",
+    "meaning": "trận đấu",
+    "example": "日曜日に試合があります。",
+    "exampleVi": "Chủ nhật có trận đấu.",
+    "note": ""
+   },
+   {
+    "term": "約束",
+    "reading": "やくそく",
+    "meaning": "lời hẹn, lời hứa",
+    "example": "友達と約束があります。",
+    "exampleVi": "Tôi có hẹn với bạn.",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "key": "n4-bai1-ngu-phap",
+  "level": "N4",
+  "kind": "grammar",
+  "course": "JLPT N4 Foundations",
+  "chapter": "Chương 1: Kế hoạch và ý định",
+  "chapterOrder": 1,
+  "section": "Ngữ pháp",
+  "sectionType": "GRAMMAR",
+  "sectionOrder": 2,
+  "title": "Ngữ pháp – Kế hoạch và ý định",
+  "items": [
+   {
+    "term": "Vるつもりです",
+    "reading": "",
+    "meaning": "Dự định làm V",
+    "example": "来年、日本へ行くつもりです。",
+    "exampleVi": "Sang năm tôi dự định đi Nhật.",
+    "note": "V ở thể từ điển (る)."
+   },
+   {
+    "term": "Vたいです",
+    "reading": "",
+    "meaning": "Muốn làm V",
+    "example": "日本の料理を食べたいです。",
+    "exampleVi": "Tôi muốn ăn món Nhật.",
+    "note": "Bỏ ます rồi thêm たい."
+   },
+   {
+    "term": "Vたことがあります",
+    "reading": "",
+    "meaning": "Đã từng làm V",
+    "example": "富士山に登ったことがあります。",
+    "exampleVi": "Tôi đã từng leo núi Phú Sĩ.",
+    "note": "V ở thể た."
+   },
+   {
+    "term": "Vてもいいです",
+    "reading": "",
+    "meaning": "Được phép làm V",
+    "example": "ここで写真を撮ってもいいですか。",
+    "exampleVi": "Tôi chụp ảnh ở đây được không?",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "key": "n4-bai2-tu-vung",
+  "level": "N4",
+  "kind": "vocab",
+  "course": "JLPT N4 Foundations",
+  "chapter": "Chương 2: Lý do, lời khuyên và so sánh",
+  "chapterOrder": 2,
+  "section": "Từ vựng",
+  "sectionType": "VOCABULARY",
+  "sectionOrder": 1,
+  "title": "Từ vựng – Lý do, lời khuyên và so sánh",
+  "items": [
+   {
+    "term": "理由",
+    "reading": "りゆう",
+    "meaning": "lý do",
+    "example": "遅れた理由を説明します。",
+    "exampleVi": "Tôi giải thích lý do đến muộn.",
+    "note": ""
+   },
+   {
+    "term": "天気予報",
+    "reading": "てんきよほう",
+    "meaning": "dự báo thời tiết",
+    "example": "天気予報によると、明日は雨です。",
+    "exampleVi": "Theo dự báo thời tiết, ngày mai có mưa.",
+    "note": ""
+   },
+   {
+    "term": "遅れる",
+    "reading": "おくれる",
+    "meaning": "bị trễ",
+    "example": "電車が遅れました。",
+    "exampleVi": "Tàu bị trễ.",
+    "note": ""
+   },
+   {
+    "term": "慣れる",
+    "reading": "なれる",
+    "meaning": "quen với",
+    "example": "日本の生活に慣れました。",
+    "exampleVi": "Tôi đã quen với cuộc sống ở Nhật.",
+    "note": ""
+   },
+   {
+    "term": "忘れる",
+    "reading": "わすれる",
+    "meaning": "quên",
+    "example": "宿題を忘れました。",
+    "exampleVi": "Tôi quên làm bài tập.",
+    "note": ""
+   },
+   {
+    "term": "壊れる",
+    "reading": "こわれる",
+    "meaning": "bị hỏng",
+    "example": "時計が壊れました。",
+    "exampleVi": "Đồng hồ bị hỏng.",
+    "note": ""
+   },
+   {
+    "term": "払う",
+    "reading": "はらう",
+    "meaning": "trả tiền",
+    "example": "現金で払います。",
+    "exampleVi": "Tôi trả bằng tiền mặt.",
+    "note": ""
+   },
+   {
+    "term": "汚い",
+    "reading": "きたない",
+    "meaning": "bẩn",
+    "example": "部屋が汚いです。",
+    "exampleVi": "Căn phòng bẩn.",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "key": "n4-bai2-ngu-phap",
+  "level": "N4",
+  "kind": "grammar",
+  "course": "JLPT N4 Foundations",
+  "chapter": "Chương 2: Lý do, lời khuyên và so sánh",
+  "chapterOrder": 2,
+  "section": "Ngữ pháp",
+  "sectionType": "GRAMMAR",
+  "sectionOrder": 2,
+  "title": "Ngữ pháp – Lý do, lời khuyên và so sánh",
+  "items": [
+   {
+    "term": "Vたほうがいいです",
+    "reading": "",
+    "meaning": "Nên làm V",
+    "example": "早く寝たほうがいいです。",
+    "exampleVi": "Bạn nên đi ngủ sớm.",
+    "note": ""
+   },
+   {
+    "term": "Vないほうがいいです",
+    "reading": "",
+    "meaning": "Không nên làm V",
+    "example": "夜遅くコーヒーを飲まないほうがいいです。",
+    "exampleVi": "Không nên uống cà phê muộn buổi tối.",
+    "note": ""
+   },
+   {
+    "term": "〜ので",
+    "reading": "",
+    "meaning": "Vì ... nên ...",
+    "example": "雨が降っているので、家にいます。",
+    "exampleVi": "Vì trời đang mưa nên tôi ở nhà.",
+    "note": "Lịch sự và mềm hơn から."
+   },
+   {
+    "term": "AよりBのほうが〜",
+    "reading": "",
+    "meaning": "B ... hơn A",
+    "example": "電車よりバスのほうが安いです。",
+    "exampleVi": "Xe buýt rẻ hơn tàu điện.",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "key": "n3-bai1-tu-vung",
+  "level": "N3",
+  "kind": "vocab",
+  "course": "JLPT N3 Foundations",
+  "chapter": "Chương 1: Công việc và mục đích",
+  "chapterOrder": 1,
+  "section": "Từ vựng",
+  "sectionType": "VOCABULARY",
+  "sectionOrder": 1,
+  "title": "Từ vựng – Công việc và mục đích",
+  "items": [
+   {
+    "term": "会議",
+    "reading": "かいぎ",
+    "meaning": "cuộc họp",
+    "example": "会議は三時に始まります。",
+    "exampleVi": "Cuộc họp bắt đầu lúc ba giờ.",
+    "note": ""
+   },
+   {
+    "term": "資料",
+    "reading": "しりょう",
+    "meaning": "tài liệu",
+    "example": "会議の資料を準備します。",
+    "exampleVi": "Tôi chuẩn bị tài liệu cho cuộc họp.",
+    "note": ""
+   },
+   {
+    "term": "締め切り",
+    "reading": "しめきり",
+    "meaning": "hạn chót",
+    "example": "レポートの締め切りは金曜日です。",
+    "exampleVi": "Hạn nộp báo cáo là thứ Sáu.",
+    "note": ""
+   },
+   {
+    "term": "経験",
+    "reading": "けいけん",
+    "meaning": "kinh nghiệm",
+    "example": "海外で働いた経験があります。",
+    "exampleVi": "Tôi có kinh nghiệm làm việc ở nước ngoài.",
+    "note": ""
+   },
+   {
+    "term": "担当",
+    "reading": "たんとう",
+    "meaning": "phụ trách",
+    "example": "この仕事は私が担当しています。",
+    "exampleVi": "Công việc này do tôi phụ trách.",
+    "note": ""
+   },
+   {
+    "term": "責任",
+    "reading": "せきにん",
+    "meaning": "trách nhiệm",
+    "example": "自分の言葉に責任を持ちます。",
+    "exampleVi": "Tôi chịu trách nhiệm về lời nói của mình.",
+    "note": ""
+   },
+   {
+    "term": "契約",
+    "reading": "けいやく",
+    "meaning": "hợp đồng",
+    "example": "新しい契約を結びました。",
+    "exampleVi": "Chúng tôi đã ký hợp đồng mới.",
+    "note": ""
+   },
+   {
+    "term": "習慣",
+    "reading": "しゅうかん",
+    "meaning": "thói quen",
+    "example": "早く起きる習慣をつけました。",
+    "exampleVi": "Tôi đã tập thói quen dậy sớm.",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "key": "n3-bai1-ngu-phap",
+  "level": "N3",
+  "kind": "grammar",
+  "course": "JLPT N3 Foundations",
+  "chapter": "Chương 1: Công việc và mục đích",
+  "chapterOrder": 1,
+  "section": "Ngữ pháp",
+  "sectionType": "GRAMMAR",
+  "sectionOrder": 2,
+  "title": "Ngữ pháp – Công việc và mục đích",
+  "items": [
+   {
+    "term": "Vるために",
+    "reading": "",
+    "meaning": "Để làm V (mục đích có chủ ý)",
+    "example": "日本で働くために、日本語を勉強しています。",
+    "exampleVi": "Tôi học tiếng Nhật để làm việc ở Nhật.",
+    "note": "Cùng chủ ngữ ở hai vế."
+   },
+   {
+    "term": "Vるように",
+    "reading": "",
+    "meaning": "Để có thể V, để không V",
+    "example": "忘れないように、メモをします。",
+    "exampleVi": "Tôi ghi chú để không quên.",
+    "note": "Hay đi với thể khả năng hoặc thể phủ định."
+   },
+   {
+    "term": "Vることにする",
+    "reading": "",
+    "meaning": "Tự quyết định làm V",
+    "example": "毎日運動することにしました。",
+    "exampleVi": "Tôi đã quyết định tập thể dục mỗi ngày.",
+    "note": ""
+   },
+   {
+    "term": "Vることになる",
+    "reading": "",
+    "meaning": "Được quyết định là V (do hoàn cảnh)",
+    "example": "来月から東京で働くことになりました。",
+    "exampleVi": "Từ tháng sau tôi sẽ làm việc ở Tokyo.",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "key": "n3-bai2-tu-vung",
+  "level": "N3",
+  "kind": "vocab",
+  "course": "JLPT N3 Foundations",
+  "chapter": "Chương 2: Xã hội và tin tức",
+  "chapterOrder": 2,
+  "section": "Từ vựng",
+  "sectionType": "VOCABULARY",
+  "sectionOrder": 1,
+  "title": "Từ vựng – Xã hội và tin tức",
+  "items": [
+   {
+    "term": "政治",
+    "reading": "せいじ",
+    "meaning": "chính trị",
+    "example": "政治のニュースを見ます。",
+    "exampleVi": "Tôi xem tin chính trị.",
+    "note": ""
+   },
+   {
+    "term": "経済",
+    "reading": "けいざい",
+    "meaning": "kinh tế",
+    "example": "日本の経済について調べます。",
+    "exampleVi": "Tôi tìm hiểu về kinh tế Nhật Bản.",
+    "note": ""
+   },
+   {
+    "term": "環境",
+    "reading": "かんきょう",
+    "meaning": "môi trường",
+    "example": "環境を守ることは大切です。",
+    "exampleVi": "Bảo vệ môi trường là điều quan trọng.",
+    "note": ""
+   },
+   {
+    "term": "事故",
+    "reading": "じこ",
+    "meaning": "tai nạn",
+    "example": "駅の近くで事故がありました。",
+    "exampleVi": "Đã có tai nạn gần nhà ga.",
+    "note": ""
+   },
+   {
+    "term": "情報",
+    "reading": "じょうほう",
+    "meaning": "thông tin",
+    "example": "インターネットで情報を集めます。",
+    "exampleVi": "Tôi thu thập thông tin trên mạng.",
+    "note": ""
+   },
+   {
+    "term": "社会",
+    "reading": "しゃかい",
+    "meaning": "xã hội",
+    "example": "社会の問題を考えます。",
+    "exampleVi": "Tôi suy nghĩ về các vấn đề xã hội.",
+    "note": ""
+   },
+   {
+    "term": "規則",
+    "reading": "きそく",
+    "meaning": "quy tắc",
+    "example": "学校の規則を守ります。",
+    "exampleVi": "Tôi tuân thủ quy tắc của trường.",
+    "note": ""
+   },
+   {
+    "term": "地震",
+    "reading": "じしん",
+    "meaning": "động đất",
+    "example": "昨夜、大きな地震がありました。",
+    "exampleVi": "Đêm qua có một trận động đất lớn.",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "key": "n3-bai2-ngu-phap",
+  "level": "N3",
+  "kind": "grammar",
+  "course": "JLPT N3 Foundations",
+  "chapter": "Chương 2: Xã hội và tin tức",
+  "chapterOrder": 2,
+  "section": "Ngữ pháp",
+  "sectionType": "GRAMMAR",
+  "sectionOrder": 2,
+  "title": "Ngữ pháp – Xã hội và tin tức",
+  "items": [
+   {
+    "term": "〜によると〜そうです",
+    "reading": "",
+    "meaning": "Theo ... thì nghe nói ...",
+    "example": "ニュースによると、明日は雪が降るそうです。",
+    "exampleVi": "Theo tin tức, ngày mai nghe nói sẽ có tuyết.",
+    "note": "Dùng khi truyền đạt thông tin nghe được."
+   },
+   {
+    "term": "〜らしい",
+    "reading": "",
+    "meaning": "Nghe nói, hình như",
+    "example": "田中さんは来月結婚するらしいです。",
+    "exampleVi": "Nghe nói anh Tanaka tháng sau kết hôn.",
+    "note": ""
+   },
+   {
+    "term": "Vてしまう",
+    "reading": "",
+    "meaning": "Lỡ làm V; làm xong V",
+    "example": "大切な資料を忘れてしまいました。",
+    "exampleVi": "Tôi lỡ quên tài liệu quan trọng.",
+    "note": ""
+   },
+   {
+    "term": "Nばかり",
+    "reading": "",
+    "meaning": "Toàn là, chỉ toàn",
+    "example": "弟はゲームばかりしています。",
+    "exampleVi": "Em trai tôi chỉ toàn chơi game.",
+    "note": ""
+   }
+  ]
+ }
+]
